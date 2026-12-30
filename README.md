@@ -1,8 +1,13 @@
 # 五台山 · 白塔与台怀 ｜ Mount Wutai
 
-[进入网页版](https://ironadd.github.io/wutaishan-3d/)　·　[下载 Blender 工程与 GLB](https://github.com/ironadd/wutaishan-3d/releases/latest/download/wutaishan-3d-models.zip)　·　[发行记录](https://github.com/ironadd/wutaishan-3d/releases)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/wutaishan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/wutaishan-3d/releases/latest/download/wutaishan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
+
+从台怀镇进入塔院寺，绕白塔看经筒，切换五座台顶看高山草甸。<br>
+[Circle the White Stupa](https://ironadd.github.io/wutaishan-3d/#wheels/walk/2/0) to see its prayer wheels and the rings above the dome. Switch from the temples of Taihuai to the meadows on any of the five summits.
 
 [![白塔与台怀 · Blender 实际模型渲染](docs/preview.jpg)](https://ironadd.github.io/wutaishan-3d/)
+
+[发行记录](https://github.com/ironadd/wutaishan-3d/releases)
 
 穿过清凉胜境牌楼，走进塔院寺。大殿后方有一座白色覆钵塔，拾级可见经筒，抬头能看到十三相轮与檐下的风铎。从东门出去，沿显通寺中轴向北，绕过大雄宝殿，穿过白色的无量殿，再沿山脊登上菩萨顶。隔着清水河，黛螺顶的寺院坐落在另一侧山头。
 
@@ -70,3 +75,21 @@ python tools/stone.py
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
 
 The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/emeishan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/emeishan.webp" alt="峨眉山 · Mount Emei"><br><strong>峨眉山</strong><br><sub>Mount Emei</sub></a><br><a href="https://github.com/ironadd/emeishan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/jiuhuashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/jiuhuashan.webp" alt="九华山 · Mount Jiuhua"><br><strong>九华山</strong><br><sub>Mount Jiuhua</sub></a><br><a href="https://github.com/ironadd/jiuhuashan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/putuoshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/putuoshan.webp" alt="普陀山 · Mount Putuo"><br><strong>普陀山</strong><br><sub>Mount Putuo</sub></a><br><a href="https://github.com/ironadd/putuoshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
